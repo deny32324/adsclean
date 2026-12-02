@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Find wasted spend in Google Ads search terms reports and export negative keywords for Google Ads Editor"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["google-ads", "ppc", "negative-keywords", "search-terms", "sem"]
 classifiers = [
