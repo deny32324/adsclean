@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adsclean"
+version = "0.1.0"
+description = "Find wasted spend in Google Ads search terms reports and export negative keywords for Google Ads Editor"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["google-ads", "ppc", "negative-keywords", "search-terms", "sem"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Office/Business",
+]
+
+[project.scripts]
+adsclean = "adsclean.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
