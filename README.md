@@ -7,7 +7,7 @@ Find wasted spend in a Google Ads **search terms report** and export negative ke
 - Flags search terms that spent money and never converted (exact-match negatives)
 - Finds words and phrases that appear only in non-converting terms (phrase-match candidates)
 - **Under-cleans on purpose**: it never suggests a word that also appears in a converting search term
-- No dependencies, just Python 3.9+
+- No dependencies, just Python 3.10+
 
 ## Install
 
